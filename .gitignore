@@ -20,3 +20,9 @@ build/
 *.iml
 local.properties
 firebase_options.dart
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
+node_modules

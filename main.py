@@ -3,6 +3,8 @@ from tkinter import ttk
 import json
 import os
 
+import utils.transport
+import utils.session
 class TodoApp:
     def __init__(self, root):
         self.root = root
